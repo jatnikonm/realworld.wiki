@@ -1,3 +1,3 @@
 Mengubah default working directory di anaconda (windows)  
-Referensi:  
-https://techras.wordpress.com/2019/02/13/how-to-change-the-default-working-directory-of-jupyter-and-jupyter-lab-in-anaconda-navigator-on-windows-environment/
+### Referensi:  
+> https://techras.wordpress.com/2019/02/13/how-to-change-the-default-working-directory-of-jupyter-and-jupyter-lab-in-anaconda-navigator-on-windows-environment/
