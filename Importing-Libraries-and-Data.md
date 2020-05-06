@@ -10,7 +10,12 @@ Anaconda dapat digunakan untuk:
 ![](https://github.com/jatnikonm/realworld/blob/master/anaconda_environment.png)
 
 sebagai contoh jika terjadi error ketika menjalankan code pada jupyter notebook seperti gambar dibawah ini 
+
 ![](https://github.com/jatnikonm/realworld/blob/master/error_no_module.png)
 
-Hal ini disebabkan library yang akan di import belum ada 
+Hal ini disebabkan library yang akan di import belum ada. untuk install ketik dan cari library yang dibutuhkan dan install.
+
+library yang dibutuhkan dalam course real world adalah sebagai berikut:
+- numpy (Array processing for numbers, string, records and objects)
+- pandas (High-performance, easy-to-use data structures and data analytic tools)
 
