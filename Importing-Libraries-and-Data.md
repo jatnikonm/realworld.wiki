@@ -20,3 +20,4 @@ library yang dibutuhkan dalam course real world adalah sebagai berikut:
 - pandas (High-performance, easy-to-use data structures and data analytic tools)
 - matplotlib (publication quality figures in python)
 - seaborn (statistical data visualization)
+- scikit-learn (a set of python modules for machine learning and data mining)
