@@ -13,9 +13,10 @@ sebagai contoh jika terjadi error ketika menjalankan code pada jupyter notebook 
 
 ![](https://github.com/jatnikonm/realworld/blob/master/error_no_module.png)
 
-Hal ini disebabkan library yang akan di import belum ada. untuk install ketik dan cari library yang dibutuhkan dan install.
+Hal ini disebabkan library yang akan di import belum ada. untuk install ketik dan cari library yang dibutuhkan dan install. Didalam sebuah library terdapat packages yang saling terhubung dan dependency
 
 library yang dibutuhkan dalam course real world adalah sebagai berikut:
 - numpy (Array processing for numbers, string, records and objects)
 - pandas (High-performance, easy-to-use data structures and data analytic tools)
+- matplotlib (publication quality figures in python)
 
