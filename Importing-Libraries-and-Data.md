@@ -6,3 +6,5 @@ Anaconda dapat digunakan untuk:
 - membuat environment (virenv) 
 - menjalankan (launch) jupyter notebook
 - instalasi library (pada menu environment)
+
+![](https://github.com/jatnikonm/realworld/blob/master/anaconda_environment.png)
