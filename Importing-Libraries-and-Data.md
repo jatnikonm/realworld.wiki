@@ -8,3 +8,9 @@ Anaconda dapat digunakan untuk:
 - instalasi library (pada menu environment)
 
 ![](https://github.com/jatnikonm/realworld/blob/master/anaconda_environment.png)
+
+sebagai contoh jika terjadi error ketika menjalankan code pada jupyter notebook seperti gambar dibawah ini 
+![](https://github.com/jatnikonm/realworld/blob/master/error_no_module.png)
+
+Hal ini disebabkan library yang akan di import belum ada 
+
