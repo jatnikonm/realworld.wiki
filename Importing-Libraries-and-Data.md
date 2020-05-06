@@ -19,4 +19,4 @@ library yang dibutuhkan dalam course real world adalah sebagai berikut:
 - numpy (Array processing for numbers, string, records and objects)
 - pandas (High-performance, easy-to-use data structures and data analytic tools)
 - matplotlib (publication quality figures in python)
-
+- seaborn (statistical data visualization)
