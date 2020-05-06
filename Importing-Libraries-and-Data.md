@@ -17,7 +17,7 @@ Hal ini disebabkan library yang akan di import belum ada. untuk install ketik da
 
 library yang dibutuhkan dalam course real world adalah sebagai berikut:
 - numpy (Array processing for numbers, string, records and objects)
-- pandas (High-performance, easy-to-use data structures and data analytic tools) 
+- pandas (High-performance, easy-to-use data structures and data analytic tools)   
 [https://scikit-learn.org](https://scikit-learn.org)
 - matplotlib (publication quality figures in python)
 - seaborn (statistical data visualization)
