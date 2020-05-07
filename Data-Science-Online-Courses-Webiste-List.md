@@ -11,3 +11,10 @@ https://www.amazon.com/Naked-Statistics-Stripping-Dread-Data/dp/039334777X/
 https://www.amazon.com/Lean-Analytics-Better-Startup-Faster/dp/1449335675/
 https://www.amazon.com/Lean-Analytics-Better-Startup-Faster/dp/1449335675/
 
+Remote job portals:
+
+https://remoteok.io/remote-data-science-jobs
+https://upwork.com/
+https://weworkremotely.com/
+https://angel.co/r/remote-friendly/data-scientist-analyst/jobs
+
