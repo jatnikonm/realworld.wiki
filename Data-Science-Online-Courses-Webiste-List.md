@@ -18,3 +18,6 @@ https://upwork.com/
 https://weworkremotely.com/
 https://angel.co/r/remote-friendly/data-scientist-analyst/jobs
 
+Belajat library matplotib
+https://www.tutorialspoint.com/matplotlib/index.htm
+
